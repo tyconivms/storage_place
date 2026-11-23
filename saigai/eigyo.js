@@ -1,1 +1,1 @@
-myCountUp( 2024,5,20 );
+myCountUp( 2026,6,29 );
